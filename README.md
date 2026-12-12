@@ -40,7 +40,7 @@ I also have Linguaskill English at C1.
 | Project | What it is |
 |---|---|
 | [david-agent](https://github.com/DavidRm1911/david-agent) | An agent runtime in Python with a model router, tools, MCP, permissions, SQLite memory and a Docker sandbox |
-| [cardiostream-iot](https://github.com/DavidRm1911/cardiostream-iot) | A C++ framework for streaming ECG and EMG signals on ESP32 |
+| [cardiostream-iot](https://github.com/DavidRm1911/cardiostream-iot) | Heartly, my UPC thesis on remote arrhythmia detection. This repo holds the early ECG prototype on ESP32. The full system uses a .NET 10 serverless backend on AWS, the CNN model E12 on SageMaker and HL7 FHIR R4 |
 | [aws-ec2-rds-multi-account-inventory](https://github.com/DavidRm1911/aws-ec2-rds-multi-account-inventory) | A Lambda that inventories EC2 and RDS across AWS accounts and writes an Excel report to S3 |
 | [mem0-mcp-selfhosted](https://github.com/DavidRm1911/mem0-mcp-selfhosted) | My fork of a self-hosted mem0 MCP server, where I added Gemini as the main LLM provider and fixed search and extraction issues |
 
